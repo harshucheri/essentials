@@ -3,7 +3,7 @@
   const view = document.getElementById('view');
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const money = (n) => n == null ? '—' : (n < 0 ? '\u2212\u20b9' : '\u20b9') + Math.abs(Math.round(n)).toLocaleString('en-IN');
-  const cr = (n) => n == null ? '—' : n >= 10000000 ? (n/10000000).toFixed(n%10000000?2:0).replace(/\.00$/,'') + ' Cr' : (n/100000).toFixed(n%100000?1:0).replace(/\.0$/,'') + ' L';
+  const cr = (n) => n == null ? '—' : n >= 10000000 ? '₹' + (n/10000000).toFixed(n%10000000?1:0).replace(/\.0$/,'') + ' crore' : '₹' + (n/100000).toFixed(n%100000?1:0).replace(/\.0$/,'') + ' lakh';
   let D = { cards: [], guide: [], ins: null };
   const state = { tier: 'All', sort: 'net150' };
 

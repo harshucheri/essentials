@@ -305,7 +305,7 @@
  },
  {
   "id": "ultimate",
-  "name": "Ultimate",
+  "name": "Ultimate Card",
   "bank": "Standard Chartered",
   "tier": "Premium",
   "job": "Flat 3.3% with points worth a rupee each, for people who will not chase transfers",
@@ -580,7 +580,7 @@
  },
  {
   "id": "upirupay",
-  "name": "UPI RuPay",
+  "name": "UPI RuPay Card",
   "bank": "HDFC Bank",
   "tier": "Cashback",
   "job": "Cashback on UPI payments: groceries, dining and bills",
@@ -616,7 +616,7 @@
  },
  {
   "id": "amazonpay",
-  "name": "Amazon Pay",
+  "name": "Amazon Pay ICICI",
   "bank": "ICICI Bank",
   "tier": "Cashback",
   "job": "Free card for Amazon shopping",
@@ -651,7 +651,7 @@
  },
  {
   "id": "sbicashback",
-  "name": "Cashback",
+  "name": "Cashback Card",
   "bank": "SBI Card",
   "tier": "Cashback",
   "job": "5% on online spend, but the April 2026 caps now bite",
@@ -899,7 +899,7 @@
  },
  {
   "id": "indianoil",
-  "name": "IndianOil",
+  "name": "IndianOil HDFC",
   "bank": "HDFC Bank",
   "tier": "Fuel",
   "job": "5% back on fuel at IndianOil",
