@@ -1,4 +1,4 @@
-const CACHE = 'essentials-v2';
+const CACHE = 'essentials-v3';
 const CORE = ['./', './index.html', './styles.css', './app.js', './data/cards.json', './data/guide.json', './data/insurance.json', './favicon.svg', './manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });

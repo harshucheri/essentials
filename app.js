@@ -130,7 +130,6 @@
     if (el) el.textContent = list.length + (list.length === 1 ? ' card' : ' cards');
     if (!list.length) return '<p class="empty">No card matches that.</p>';
     return list.map(c => `<a class="row" href="#/cards/${esc(c.id)}">
-      <span class="n-badge">${c.number}</span>
       <span class="r-main"><span class="r-title">${esc(c.name)}</span><span class="r-sub">${esc(c.bank)} \u00b7 ${esc(c.tier)} \u00b7 fee ${money(c.fee_annual)}</span></span>
       <span class="r-num"><span class="r-net">${money(c[state.sort === 'fee_annual' ? 'net150' : state.sort])}</span><span class="r-lab">${state.sort === 'fee_annual' ? 'net / yr at 1.5L' : 'net / yr'}</span></span>
       <span class="chev">\u203a</span>
@@ -160,7 +159,7 @@
     const g = D.guide.filter(x => x.pick === id);
     return `<div class="wrap detail">
       <div class="dhead">
-        <p class="kicker">Card ${c.number} of 29 \u00b7 ${esc(c.tier)}</p>
+        <p class="kicker">${esc(c.tier)} card \u00b7 checked ${esc(c.checked)}</p>
         <h1>${esc(c.name)}</h1>
         <p class="sub">${esc(c.bank)} \u00b7 ${esc(c.job)}</p>
       </div>
