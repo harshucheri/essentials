@@ -1,0 +1,386 @@
+{
+ "checked": "28 Dec 2026",
+ "needs": [
+  {
+   "key": "health",
+   "title": "Health",
+   "kicker": "One hospital bill decides this one",
+   "oneLine": "The only cover where a room-rent cap can cost you more than the premium you saved.",
+   "answer": "An individual indemnity plan, ₹10 lakh minimum, with no room-rent cap, unlimited restore and the 3-year pre-existing wait. From an insurer that settles over 95% of health claims. In Delhi, price ₹25 lakh if you can: the plan you buy at 26 is the one you keep, because switching restarts your waiting periods.",
+   "matters": [
+    {
+     "h": "Room-rent cap",
+     "p": "A cap like “1% of sum insured” or “single AC room” does not just limit the room. Surgeon fees, ICU and investigations are paid in proportion to the room you take. An ₹8,000 room against a ₹4,500 cap can turn a ₹3 lakh bill into a ₹1.6 lakh payout. No cap is the feature worth paying for."
+    },
+    {
+     "h": "Restoration",
+     "p": "One restore covers a second hospitalisation in the same year; unlimited covers a third. On a family floater, one restore is fine until two people are hospitalised in the same year."
+    },
+    {
+     "h": "Pre-existing waiting",
+     "p": "IRDAI now caps it at 3 years. Day-one riders exist for specific conditions (BP, diabetes, thyroid) and are worth it if you have one. Port rather than switch: served waiting periods move with you."
+    },
+    {
+     "h": "Co-pay and sub-limits",
+     "p": "A 20% co-pay means you pay a fifth of every claim, for life. A ₹5 lakh plan with no co-pay beats a ₹10 lakh plan with one."
+    },
+    {
+     "h": "The 60-month moratorium",
+     "p": "After 60 months of continuous cover the insurer cannot contest a claim for non-disclosure, except proven fraud (IRDAI Master Circular on Health Insurance, 29 May 2024, cl. 13). Ported years count. Every year you stay is worth something."
+    },
+    {
+     "h": "Who actually settles",
+     "p": "Claim settlement ratio by count, FY2025-26: HDFC ERGO 97.8%, Care 97.1%, Niva Bupa 94.5%, ICICI Lombard 94.3%, Star 91.3%, Tata AIG 90.1%. A high ratio on a big claim book means more than a perfect one on a small book."
+    },
+    {
+     "h": "Network where you live",
+     "p": "Cashless works only in-network. Check the Delhi hospitals you would actually use are on the list, and that the room categories there are covered."
+    }
+   ],
+   "picks": [
+    {
+     "name": "HDFC ERGO Optima Secure+",
+     "tag": "The default choice",
+     "why": "No room-rent cap, a bonus that adds 100% of the base sum insured every year with no ceiling, and unlimited restoration. 97.8% of health claims settled in FY2025-26, the best of the large insurers.",
+     "tradeoff": "Costs more than Care for the same cover (₹11,000 vs ₹9,500 for ₹10 lakh at 30, broker quotes, May 2026). The non-payables “Protect” benefit is built in and can be removed to cut the premium.",
+     "facts": [
+      "No room cap",
+      "+100% bonus a year, no limit",
+      "Unlimited restore",
+      "PED wait 3 years",
+      "CSR 97.8%"
+     ]
+    },
+    {
+     "name": "Care Supreme",
+     "tag": "Best price",
+     "why": "No room limit at ₹5 lakh and above, unlimited restore, 97.1% claims settled, and the cheapest of the serious plans: about ₹9,500 a year for ₹10 lakh at 30.",
+     "tradeoff": "Care is among the three most-complained-about health insurers (ET, May 2026). You are trading service risk for price.",
+     "facts": [
+      "No room cap at ₹5L+",
+      "Unlimited restore",
+      "CSR 97.1%",
+      "₹5L–₹6Cr sums"
+     ]
+    },
+    {
+     "name": "Niva Bupa ReAssure 3.0",
+     "tag": "Unlimited cover",
+     "why": "The only one of the three that sells an unlimited sum insured, with a wellness discount of up to 30% at renewal and 94.5% of claims settled.",
+     "tradeoff": "At the Elite level unlimited cover still caps you to a single AC room; Black (any room) prices near HDFC ERGO. A room cap inside an unlimited policy is still a room cap.",
+     "facts": [
+      "Unlimited SI option",
+      "30% wellness discount",
+      "CSR 94.5%",
+      "PED wait 3 years"
+     ]
+    }
+   ],
+   "skip": "Skip anything with a percentage room cap, a co-pay clause, or a ₹5 lakh ceiling sold as “enough”. At Delhi private-hospital prices it is not.",
+   "checks": [
+    "Ask for the Customer Information Sheet before paying. Every policy must give you one (IRDAI, 2024).",
+    "Get the exact room categories covered, in writing.",
+    "Check the Delhi hospital list for cashless.",
+    "Confirm the pre-existing wait and any day-one riders.",
+    "Use the 30-day free look: a policy of a year or more can be returned within 30 days."
+   ],
+   "unverified": "Premiums here are broker-quoted ranges for a 30-year-old non-smoker (Square Insurance via ET, May 2026; Mint, April 2026). A quote at 26 will be lower. Get your own from the insurer's site.",
+   "sources": [
+    {
+     "t": "ET: comparison of Care, HDFC ERGO, Niva Bupa, Tata AIG, ICICI Lombard",
+     "u": "https://m.economictimes.com/wealth/insure/best-ways-to-find-the-right-health-insurance-policy-a-comparison-of-icici-lombard-hdfc-ergo-care-niva-bupa-tata-aig-policies/amp_articleshow/131109220.cms"
+    },
+    {
+     "t": "Mint: ReAssure 3.0 vs Optima Secure+, April 2026",
+     "u": "https://www.livemint.com/money/personal-finance/niva-bupa-reassure-3-0-vs-hdfc-ergo-optima-secure-which-health-plan-is-worth-your-money-in-2026-11776671463821.html"
+    },
+    {
+     "t": "IRDAI Master Circular on Health Insurance 2024, in plain English",
+     "u": "https://www.bestworstinsurance.com/in/documents/irdai-master-circular-health-insurance-2024"
+    },
+    {
+     "t": "Health claim settlement ratio FY2025-26, insurer filings",
+     "u": "https://happyinsurance.in/health-insurance/companies/claim-settlement-ratio/"
+    }
+   ]
+  },
+  {
+   "key": "term",
+   "title": "Term life",
+   "kicker": "The cheapest thing that decides what your family has",
+   "oneLine": "Pure term, ₹1 crore minimum, bought now while you are 26 and the price is locked.",
+   "answer": "A pure term plan for ₹1 crore, running to age 60–65, from an insurer settling over 98% of individual death claims. At 26 that is about ₹600 a month. The premium is fixed at the age you buy, so every year of waiting costs you for the next thirty.",
+   "matters": [
+    {
+     "h": "Pure term, nothing else",
+     "p": "A term plan pays only on death. An endowment or ULIP that “returns your premium” charges three to four times as much for a fraction of the cover. Insurance and investing are two separate jobs."
+    },
+    {
+     "h": "How much cover",
+     "p": "15–20 times annual income is the working rule, plus outstanding loans. ₹1 crore is a floor, not a target."
+    },
+    {
+     "h": "Claims actually paid",
+     "p": "FY2024-25, IRDAI Annual Report: Max Life 99.80%, HDFC Life 99.72%, ICICI Pru 99.34%, LIC 98.74%, SBI Life 98.56%. Check the ratio by amount, not only by count: at ₹1 crore and above, the amount ratio is where a weak insurer shows."
+    },
+    {
+     "h": "What gets claims rejected",
+     "p": "Non-disclosure, almost always. Declare every diagnosis, hospital visit and regular medicine, even ones you think are trivial. The insurer can contest for three years; after that only for proven fraud."
+    },
+    {
+     "h": "How it pays",
+     "p": "Lump sum, monthly income, or a mix. A family that has never handled a crore is usually better served by income plus a lump sum. Choose at proposal, because you cannot switch at claim time."
+    },
+    {
+     "h": "Riders worth paying for",
+     "p": "Critical illness (pays on diagnosis, not death) and waiver of premium (policy continues if you are disabled). Accidental death is cheap and narrow."
+    },
+    {
+     "h": "Buy young",
+     "p": "The premium is set by your age at purchase. ₹1 crore costs about ₹586 a month at 25 and ₹911 at 35 (Policybazaar calculator, indicative)."
+    }
+   ],
+   "picks": [
+    {
+     "name": "Max Life Smart Term Plan Plus",
+     "tag": "Highest claim record",
+     "why": "99.80% of individual death claims settled in FY2024-25, the best of the large insurers, and a special exit value if you stop paying after a set period.",
+     "tradeoff": "The exit-value variant costs more than plain term. If you will never surrender it, plain term is cheaper for the same cover.",
+     "facts": [
+      "CSR 99.80%",
+      "₹25L–₹20Cr cover",
+      "Exit value option"
+     ]
+    },
+    {
+     "name": "HDFC Life Click 2 Protect Supreme Plus",
+     "tag": "Best for a 26-year-old",
+     "why": "99.72% of claims settled, plus a life-stage benefit that raises your cover automatically at marriage or a child, with no fresh medicals. At 26, both are ahead of you.",
+     "tradeoff": "Four payout options make the proposal longer. Pick deliberately: you cannot change it later.",
+     "facts": [
+      "CSR 99.72%",
+      "Life-stage auto increase",
+      "4 payout options"
+     ]
+    },
+    {
+     "name": "ICICI Pru iProtect Smart Plus",
+     "tag": "Riders in one bundle",
+     "why": "99.34%, cover up to ₹20 crore, and one rider bundle for critical illness, accidental death and disability instead of buying each separately.",
+     "tradeoff": "The bundle is convenient, not the cheapest way to buy those riders individually.",
+     "facts": [
+      "CSR 99.34%",
+      "₹50L–₹20Cr",
+      "Mid-term payment switch"
+     ]
+    }
+   ],
+   "skip": "Skip anything sold as “term plus savings”, and skip a cover below ₹1 crore. A ₹25 lakh policy costs little less and settles nothing that matters.",
+   "checks": [
+    "Quote 3–4 insurers on identical inputs: same age, cover, term, no riders.",
+    "Check claim ratio by amount, not only by count.",
+    "Read the exclusions: suicide in year one, hazardous occupations, some pre-existing conditions.",
+    "Decide the payout mix before the medical.",
+    "Do the medicals honestly. A rejected claim is usually a disclosure problem."
+   ],
+   "unverified": "Premiums are Policybazaar calculator estimates for a non-smoker (₹586 a month at 25, ₹691 at 30 for ₹1 crore). Your own quote depends on medicals and income proof.",
+   "sources": [
+    {
+     "t": "Policybazaar: best term plans, CSR from IRDAI Annual Report 2024-25",
+     "u": "https://www.policybazaar.com/life-insurance/term-insurance/best-term-insurance-plans-in-india/"
+    }
+   ]
+  },
+  {
+   "key": "vehicle",
+   "title": "Vehicle",
+   "kicker": "One add-on decides the bill",
+   "oneLine": "Comprehensive, with the IDV set to replace the car and zero depreciation while it is new.",
+   "answer": "Comprehensive cover (own damage plus the third-party liability the law requires), zero depreciation while the car is under about five years old, and engine protect in Delhi. The third-party premium is fixed by IRDAI, so the only thing you are really shopping for is the own-damage price and the claim service.",
+   "matters": [
+    {
+     "h": "The legal part is fixed",
+     "p": "IRDAI sets the third-party premium. Every quote differs only on the own-damage part, so a quote that is ₹4,000 cheaper is cheaper on your own car, not on the legal cover."
+    },
+    {
+     "h": "IDV",
+     "p": "IDV is what the insurer pays if the car is stolen or written off. Online quotes default to the lowest allowed. A low IDV saves a few hundred in premium and costs lakhs at a total loss."
+    },
+    {
+     "h": "Zero depreciation",
+     "p": "Without it, plastic and fibre parts are paid at 50% and metal at depreciated value. On a car under five years old it is the add-on that actually pays."
+    },
+    {
+     "h": "Engine protect",
+     "p": "Delhi monsoon, waterlogged underpasses. A hydrostatic lock is excluded from a standard policy and costs more than the add-on ever will."
+    },
+    {
+     "h": "No-claim bonus",
+     "p": "20% off after the first claim-free year, rising to 50% after five. NCB protect keeps it if you make one claim."
+    },
+    {
+     "h": "Claim service",
+     "p": "FY2024-25 data: HDFC ERGO 99% across about 8,200 cashless garages, Bajaj Allianz 98.5% across 4,000, ICICI Lombard 96.75% across 5,900, Tata AIG 7,500 garages with live video claims, Go Digit repair-anywhere at 96%."
+    },
+    {
+     "h": "What a claim needs",
+     "p": "Photos, an FIR for theft or third-party injury, and the surveyor's approval before repairs start. Repairs begun before the survey are the most common reason a part of the bill is refused."
+    }
+   ],
+   "picks": [
+    {
+     "name": "HDFC ERGO",
+     "tag": "Widest network",
+     "why": "99% of motor claims settled and about 8,200 cashless garages, the widest of the large insurers, plus a pay-as-you-drive add-on that cuts the own-damage premium if you drive under 10,000 km a year.",
+     "tradeoff": "Rarely the cheapest quote. The distance add-on only pays off if your usage is genuinely low.",
+     "facts": [
+      "CSR 99%",
+      "~8,200 garages",
+      "Pay-as-you-drive"
+     ]
+    },
+    {
+     "name": "ICICI Lombard",
+     "tag": "Fastest claim process",
+     "why": "96.75% of claims settled and 5,900 cashless garages, with the quickest documented settlement process among the large insurers.",
+     "tradeoff": "The IDV in its online quote defaults low. Raise it before you pay.",
+     "facts": [
+      "CSR 96.75%",
+      "5,900 garages",
+      "Quick settlement"
+     ]
+    },
+    {
+     "name": "Bajaj Allianz",
+     "tag": "Spot settlement",
+     "why": "98.5% of claims settled, 4,000 garages and on-the-spot settlement for small claims.",
+     "tradeoff": "Fewer garages than HDFC ERGO or Tata AIG. Check the ones near you first.",
+     "facts": [
+      "CSR 98.5%",
+      "4,000 garages",
+      "Spot claims"
+     ]
+    },
+    {
+     "name": "Go Digit",
+     "tag": "Repair anywhere",
+     "why": "Repair anywhere instead of a fixed network, unlimited zero-dep claims and a six-month repair warranty, at 96% claims settled.",
+     "tradeoff": "Repair-anywhere means you deal with the garage yourself; a network insurer does that for you.",
+     "facts": [
+      "CSR 96%",
+      "Repair anywhere",
+      "6-month warranty"
+     ]
+    }
+   ],
+   "skip": "Skip third-party-only cover on a car you could not afford to replace, and skip the cheapest quote that quietly cuts the IDV and drops zero depreciation.",
+   "checks": [
+    "Set IDV at current market value, not the lowest the quote offers.",
+    "Zero depreciation if the car is under five years old; engine protect in Delhi.",
+    "Check the cashless garages near RK Puram.",
+    "Keep last year's NCB proof: it is worth up to 50%.",
+    "For a claim: photos, FIR where needed, surveyor approval before repairs."
+   ],
+   "unverified": "CSR and garage counts are Policybazaar's table, built on IRDAI and General Insurance Council FY2024-25 data. Premiums depend on the car, its age and your NCB, so none is quoted here.",
+   "recorded": "No vehicle recorded yet. When you add a car or bike, its policy, IDV and renewal date belong here.",
+   "sources": [
+    {
+     "t": "Policybazaar: car insurance companies, network garages and CSR",
+     "u": "https://www.policybazaar.com/motor-insurance/car-insurance/companies/"
+    }
+   ]
+  },
+  {
+   "key": "travel",
+   "title": "Travel",
+   "kicker": "A visa document as much as a cover",
+   "oneLine": "Buy it per trip. For Europe the policy is a visa requirement, and the insurer has to be on the consulate list.",
+   "answer": "A single-trip policy with USD 5,00,000 of medical cover (EUR 30,000 is the Schengen legal minimum; USD 5L is what you want for the US), covering evacuation, trip cancellation and baggage. For a Schengen visa the insurer must be on the list approved by the consulates in India.",
+   "matters": [
+    {
+     "h": "The Schengen rule",
+     "p": "EUR 30,000 minimum, valid in every Schengen state for the whole stay, covering medical repatriation, emergency hospital treatment and death. Since March 2026 an Indian policy must come from an insurer on the consulates' approved list (24 insurers). A policy from any other Indian insurer is refused at the visa counter."
+    },
+    {
+     "h": "The medical ceiling",
+     "p": "USD 3 lakh versus 5 lakh is the difference between a plan that survives a US hospital and one that does not. Buy 5 lakh."
+    },
+    {
+     "h": "What gets excluded",
+     "p": "Adventure sports, undeclared pre-existing conditions, and treatment after an accident while intoxicated. If you plan to ski, dive or ride, buy the cover that says so."
+    },
+    {
+     "h": "Cancellation and delay",
+     "p": "Delay triggers run from 6 to 12 hours. A 12-hour trigger on a 5-hour flight is a clause you will never reach. Cancellation pays only listed reasons."
+    },
+    {
+     "h": "Baggage and passport",
+     "p": "Loss and delay are separate benefits with separate caps. Check the per-item cap, not the headline."
+    },
+    {
+     "h": "What it costs",
+     "p": "A 7-day trip prices between about ₹580 and ₹1,200 depending on the medical ceiling and the delay trigger."
+    }
+   ],
+   "picks": [
+    {
+     "name": "HDFC ERGO Explorer",
+     "tag": "Best all-round",
+     "why": "USD 5,00,000 medical, cancellation and baggage loss and delay, adventure sports included at no extra cost, and pay-per-day pricing when the return date is not fixed. About ₹700–1,100 for 7 days.",
+     "tradeoff": "Not the cheapest at the entry tier. You are paying for the adventure cover and the daily pricing.",
+     "facts": [
+      "USD 5L medical",
+      "Adventure sports included",
+      "6-hour delay",
+      "₹700–1,100 / 7 days"
+     ]
+    },
+    {
+     "name": "ICICI Lombard International Travel",
+     "tag": "Best value at USD 5L",
+     "why": "USD 5,00,000 medical with cancellation and baggage, about ₹650–1,000 for 7 days, and a policy issued in minutes, which matters when the visa appointment is tomorrow.",
+     "tradeoff": "Standard 6-hour delay trigger. Check the baggage per-item cap before relying on it.",
+     "facts": [
+      "USD 5L medical",
+      "6-hour delay",
+      "₹650–1,000 / 7 days"
+     ]
+    },
+    {
+     "name": "Tata AIG Travel Guard Plus",
+     "tag": "For parents travelling",
+     "why": "USD 5,00,000 medical with no upper age limit, which makes it the one workable option for a parent at 75+.",
+     "tradeoff": "Priced at the top of the range, about ₹800–1,200 for 7 days, for the same cover.",
+     "facts": [
+      "USD 5L medical",
+      "No age limit",
+      "6-hour delay"
+     ]
+    }
+   ],
+   "skip": "Skip USD 3 lakh medical cover for anywhere outside Asia, and skip any policy that is not on the consulate list when the trip needs a Schengen visa.",
+   "checks": [
+    "For Schengen: confirm the insurer is on the current consulate-approved list before paying.",
+    "Match policy dates to arrival and departure, not to flight times.",
+    "Buy USD 5L medical, not 3L.",
+    "Declare pre-existing conditions.",
+    "Save the 24/7 assistance number offline before you fly."
+   ],
+   "unverified": "Plan covers and premium ranges come from a comparison built on IRDAI FY2024-25 data (myeazyinsurance, 2026). The consulate list changes: check the insurer's name on it at the visa centre, because that list is the only thing the counter reads.",
+   "sources": [
+    {
+     "t": "Schengen travel insurance from India: the consulate rules and approved-insurer list",
+     "u": "https://www.visafilecheck.com/india/schengen-travel-insurance"
+    },
+    {
+     "t": "Travel insurance: all 15 Indian plans compared",
+     "u": "https://myeazyinsurance.com/product-guide/travel-insurance"
+    },
+    {
+     "t": "Policybazaar: what a travel policy covers",
+     "u": "https://www.policybazaar.com/travel-insurance/"
+    }
+   ]
+  }
+ ]
+}
